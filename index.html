@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10251e">
+  <title>Parkwise — Campus Parking</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#top"><span class="brand-mark">P</span><span>parkwise<small>CAMPUS MOBILITY</small></span></a>
+    <div class="side-label">WORKSPACE</div>
+    <nav>
+      <a class="nav-item active" href="#overview"><span>▦</span> Overview</a>
+      <a class="nav-item" href="#parking-map"><span>⌗</span> Parking map</a>
+      <a class="nav-item" href="#my-bookings"><span>▤</span> My bookings</a>
+      <a class="nav-item" href="#how-it-works"><span>ⓘ</span> How it works</a>
+    </nav>
+    <div class="sidebar-bottom"><div class="help-card"><span class="help-icon">✳</span><b>Need a hand?</b><p>Find your way around campus parking.</p><a href="#how-it-works">View parking guide <span>↗</span></a></div><div class="user"><div class="avatar">SC</div><div><b>Campus visitor</b><small>Guest account</small></div><span class="dots">···</span></div></div>
+  </aside>
+
+  <main id="top">
+    <header class="topbar"><div class="crumb">Campus services <span>/</span> <b>Parking</b></div><div class="top-actions"><span class="today" id="today"></span><button class="icon-button" aria-label="Notifications">♧<i></i></button><div class="avatar small-avatar">SC</div></div></header>
+    <div class="content">
+      <section class="welcome" id="overview"><div><div class="eyebrow"><span class="live-dot"></span> LIVE CAMPUS PARKING</div><h1>Good morning, <span>campus.</span></h1><p>Find a spot, book ahead, and get on with your day.</p></div><button class="primary-button" id="jump-book">＋ <span>Book a parking spot</span></button></section>
+
+      <section class="hero-card"><div class="hero-copy"><div class="eyebrow light">NORTH CAMPUS <span class="hero-divider">/</span> PARKING</div><h2>Your next stop,<br>made <em>simple.</em></h2><p>Know before you go. Check availability across campus and reserve your spot in a few taps.</p><a class="hero-link" href="#parking-map">Explore available parking <span>→</span></a></div><div class="hero-art" aria-hidden="true"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-pin"><span>✳</span></div><div class="art-road"></div><div class="art-car">▰</div><div class="art-chip chip-a">NORTH LOT</div><div class="art-chip chip-b">YOU ARE HERE <span>●</span></div><div class="art-spark">✳</div></div><div class="hero-count"><span class="live-dot"></span> LOT STATUS <b>Updated just now</b></div></section>
+
+      <section class="stats-grid" aria-label="Parking overview"><article class="stat-card"><div class="stat-top"><span>Available spots</span><span class="stat-icon mint">⌗</span></div><div class="stat-value" id="available-count">24<span> / 48</span></div><div class="stat-note"><span class="positive">↑ 6 spots</span> available since 8 AM</div><div class="progress"><i id="occupancy-bar"></i></div><div class="progress-label"><span>OCCUPIED</span><span id="occupancy-pct">50%</span></div></article><article class="stat-card"><div class="stat-top"><span>Active bookings</span><span class="stat-icon lilac">▤</span></div><div class="stat-value" id="booking-count">12</div><div class="stat-note">Across <b>3 campus lots</b></div><div class="mini-bars"><i style="height:42%"></i><i style="height:65%"></i><i style="height:50%"></i><i style="height:78%"></i><i style="height:58%"></i><i style="height:92%"></i><i class="bar-current" style="height:70%"></i><i style="height:48%"></i><i style="height:61%"></i><i style="height:42%"></i><i style="height:55%"></i><i style="height:36%"></i></div><div class="progress-label"><span>BOOKINGS TODAY</span><span>+3 this hour</span></div></article><article class="stat-card rate-card"><div class="stat-top"><span>Campus rate</span><span class="stat-icon peach">₹</span></div><div class="stat-value">₹20<span> / hour</span></div><div class="stat-note">Pay only for the time you park.</div><div class="rate-divider"></div><div class="rate-foot"><span>First hour</span><b>₹20.00</b><span class="rate-tag">NO HIDDEN FEES</span></div></article></section>
+
+      <section class="section-heading" id="parking-map"><div><div class="eyebrow">FIND YOUR SPACE</div><h2>Parking, at a glance<span>.</span></h2><p>Pick a lot to see available spots and reserve yours.</p></div><div class="filter-group"><button class="filter active" data-filter="ALL">All spaces <span id="all-total">48</span></button><button class="filter" data-filter="CAR">Car <span>32</span></button><button class="filter" data-filter="MOTORCYCLE">Motorcycle <span>10</span></button><button class="filter" data-filter="BICYCLE">Bicycle <span>6</span></button></div></section>
+
+      <section class="parking-grid" id="lot-grid" aria-live="polite"></section>
+
+      <section class="lower-grid"><article class="booking-panel" id="my-bookings"><div class="panel-heading"><div><div class="eyebrow">YOUR PARKING</div><h3>My bookings</h3></div><span class="upcoming-tag">TODAY</span></div><div id="bookings-list"></div></article><article class="guide-panel" id="how-it-works"><div class="guide-top"><span class="guide-icon">✳</span><span class="eyebrow">QUICK GUIDE</span></div><h3>In, parked, and on<br>your way.</h3><div class="guide-steps"><div><span>01</span><p><b>Choose a campus lot</b><small>Check live availability near you.</small></p></div><div><span>02</span><p><b>Reserve your space</b><small>Select your vehicle and time.</small></p></div><div><span>03</span><p><b>Park with confidence</b><small>Your spot is held for 15 minutes.</small></p></div></div></article></section>
+      <footer>© 2026 Parkwise Campus Mobility <span>Designed for smoother days on campus <b>✳</b></span></footer>
+    </div>
+  </main>
+
+  <dialog id="booking-dialog"><form method="dialog" id="booking-form"><button class="dialog-close" aria-label="Close">×</button><div class="eyebrow">RESERVE A SPOT</div><h2>Make it a smooth arrival.</h2><p class="dialog-sub">Your selected spot will be held for 15 minutes.</p><label>Parking lot<select id="lot-select" required></select></label><label>Vehicle type<select id="vehicle-type" required><option value="CAR">Car</option><option value="MOTORCYCLE">Motorcycle</option><option value="BICYCLE">Bicycle</option></select></label><label>License plate<input id="plate" placeholder="e.g. KA 03 AB 1234" required maxlength="14"></label><label>Arrival time<input id="arrival" type="time" required></label><div class="dialog-summary"><span>Campus rate</span><b>₹20 / hour</b></div><button class="primary-button submit-booking" value="default">Confirm reservation <span>→</span></button><div class="form-message" id="form-message"></div></form></dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
